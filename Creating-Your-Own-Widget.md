@@ -1,5 +1,3 @@
-# Creating Your Own Widget
-
 You may be getting tired of the same boring old widgets that come with the Robot Arm Software Suite. If you have a custom application for the arm, or are simply interested in  creating custom programs that utilize the Robot Arm, you will be happy to know that the Robot Arm Software Suite comes with an easy to use Widget abstraction layer for just this.
 
 ## Example Creation Procedure
