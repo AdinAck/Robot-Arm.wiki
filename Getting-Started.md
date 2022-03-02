@@ -22,8 +22,8 @@ Double click on `main.py`.
 
 If all goes well, a terminal window should open, and a graphical interface should appear.
 
-![gui.png](/Users/adinack/Projects/Robot-Arm.wiki/images/gui.png)
+![](images/gui.png)
 
 ## Using the GUI
 
-In the menubar, you will see 2 options, *FIle* and *Tools*.
+In the menubar, you will see 2 options, *File* and *Tools*.
