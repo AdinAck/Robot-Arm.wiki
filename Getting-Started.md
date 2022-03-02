@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Using the robot arm for the first time
 
 ### On the desk
