@@ -1,6 +1,4 @@
-# SCARA Motion Control System Wiki
-
-## Table of Contents
+# Table of Contents
 
 - Getting Started
 
