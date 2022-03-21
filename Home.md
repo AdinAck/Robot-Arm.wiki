@@ -16,7 +16,12 @@
   
   - Mechanics
     
-    - {Mingwei}
+    - SCARA Robot Arm Design
+    - Belts
+    - Elevator 
+    - 3D Printing & Carbon Fiber
+    - GrabbyThing Rev3
+    - 
   
   - Software
     
