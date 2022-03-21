@@ -31,7 +31,7 @@ from lib.widget import Widget
 When declaring our class, we must inherit the Widget class:
 
 ```python
-class My_Widget(Widget):
+class MyWidget(Widget):
     ...
 ```
 

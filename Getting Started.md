@@ -22,7 +22,7 @@ Double click on `main.py`.
 
 If all goes well, a terminal window should open, and a graphical interface should appear.
 
-![gui.png](/Users/adinack/Projects/Robot-Arm.wiki/images/gui.png)
+![gui.png](/Users/adinack/Projects/Robot-Arm.wiki/assets/679842d8bebe89edeeb2d517f9d674951c2a2237.png)
 
 ## Using the GUI
 
