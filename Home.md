@@ -17,11 +17,11 @@
   - Mechanics
     
     - SCARA Robot Arm Design
+    - Motor Selection
     - Belts
     - Elevator 
-    - 3D Printing & Carbon Fiber
-    - GrabbyThing Rev3
-    - 
+    - Material Selection 
+    - Gripper
   
   - Software
     
