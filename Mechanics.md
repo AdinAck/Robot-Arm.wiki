@@ -14,16 +14,15 @@ Scara Robot Arm
 
 Generic Robot Arm 
 
-The bottom one has to fight against gravity and exert an incredible amount of torque on its joints just to hold the robot arm in one position! Choosing the correct design of robot arm to go for was the most important part of the design process as it outlined the obstacles that we would have face later on. 
+The Generic Robot Arm has to fight against gravity and exert an incredible amount of torque on its joints just to hold the robot arm in one position! Choosing the correct design of robot arm to go for was the most important part of the design process as it outlined the obstacles that we would have face later on. 
 
+Although not as cool, the SCARA Arm was the optimal choice since a decrease in load on the motors means faster movement and a more capable robot arm. 
 
-Although not as cool, the SCARA Arm was the optimal choice since a decrease in load on the motors means faster movement and a more powerful robot arm. 
-
-# Motor Selection
+## Motor Selection
 
 There were three types of motors that we could use: Steppers, Servos, DC Motors, BLDC Motors. 
 
-## Stepper Motors
+### Stepper Motors
 
 <img title="" src="https://m.media-amazon.com/images/I/61Q8kZ-ERZL._AC_SY355_.jpg" alt="Amazon.com: STEPPERONLINE Stepper Motor Nema 17 Bipolar 40mm 64oz.in(45Ncm)  2A 4 Lead 3D Printer Hobby CNC : Industrial & Scientific" width="185" data-align="center">
 
@@ -39,13 +38,11 @@ Cons:
 
 - Not Smooth rotation because it had to go in "steps"
 
-- No feedback on the position of the shaft (if we forcefully move the robot arm we would lose positioning)
+- No feedback on the position of the shaft (if we forcefully move the robot arm we would instantly lose positioning)
 
 - We would need a bulky stepper motor driver
 
-
-
-## Servos
+### Servos
 
 <img title="" src="https://www.pitsco.com/sharedimages/product/icongo/iCg_39197_180degServo.jpg" alt="TETRIX® MAX Standard-Scale Servo Motor (W39197)" data-align="center" width="320">
 
@@ -63,7 +60,7 @@ Cons:
 
 - They only have a fixed amount of rotation 0&deg;- 180&deg;
 
-## DC Motors & Encoder
+### DC Motors & Encoder
 
 <img title="" src="https://a.pololu-files.com/picture/0J10466.1200.jpg?e0572c52ed3eef68d09565719aad7a1b" alt="Pololu - 50:1 Metal Gearmotor 37Dx70L mm 12V with 64 CPR Encoder (Helical  Pinion)" data-align="center" width="360">
 
@@ -79,19 +76,21 @@ Cons:
 
 - Old technology 
 
-## BLDC Motors
+### BLDC Motors
 
 <img title="" src="https://shop.iflight-rc.com/image/cache/catalog/product/GM6208/6208-brushless-gimbal-motor%20(6)-1000x1000.jpg" alt="iPower Motor GM6208 150T Brushless Gimbal Motor" data-align="center" width="398">
 
 Pros: 
 
-- Powerful with FOC 
+- Powerful with FOC (Field Oriented Control) 
 
 - Spin really fast while maintaining high torque
 
-- All professional-industries use this 
+- All professional industries use this 
 
 - High efficiency
+
+- Silent
 
 Cons: 
 
@@ -101,7 +100,51 @@ Cons:
 
 
 
+## Motor Design
+
+Obviously we chose BLDC and it was a great choice.
+
+The Motor design has to be the best representation of the collaboration between me and Adin. We needing a housing to protect the motor controller, constrain the magnet, and provide mounting points to attach the motor to our robot arm 
+
+
+
+The final design is really compact and does a great job of housing the motor. It has a snap on lid which covers the ugly bolts and provides easy access to the board.
+
+
+
+![](assets/2022-03-23-11-41-11-image.png)
+
+<img src="assets/2022-03-23-11-40-56-image.png" title="" alt="" width="259">
+
+
+
 # Belts
+
+## First Version
+
+At first, I simply attached all the motors to each joint because simple is always better. But the second we put it all together in real life, the LEAN from the sheer weight of each motor was unbeareably bad.
+
+<img src="assets/2022-03-23-12-03-08-image.png" title="" alt="" width="333">
+
+## Second Version (GT2 Belts)
+
+I realized through an interesting belt-arrangement, the exact same robot arm could be achieved with belts. It moved the Center Of Gravity much closer to the center of rotation and decreased it's rotational interita by a large factor. 
+
+<img src="assets/2022-03-23-12-04-23-image.png" title="" alt="" width="490">
+
+The Second Version used GT2 Belts, the same ones that 3D Printers use. Unfortunately, they do not handle torque that well and they were extremely prone to stripping even though they were tensioned.
+
+## Current Version (MCmaster belts)
+
+Current version uses MCMaster's 0.2" pitch belts which give us all the benefits of the GT2 Belt (thin and easy to bend) whilst being much harder to strip. 
+
+![](assets/2022-03-23-16-42-10-image.png)
+
+
+
+
+
+# 
 
 # Elevator
 
