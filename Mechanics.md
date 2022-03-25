@@ -98,25 +98,17 @@ Cons:
 
 - Have to make our own motor controller
 
-
-
 ## Motor Design
 
 Obviously we chose BLDC and it was a great choice.
 
 The Motor design has to be the best representation of the collaboration between me and Adin. We needing a housing to protect the motor controller, constrain the magnet, and provide mounting points to attach the motor to our robot arm 
 
-
-
 The final design is really compact and does a great job of housing the motor. It has a snap on lid which covers the ugly bolts and provides easy access to the board.
-
-
 
 ![](assets/2022-03-23-11-41-11-image.png)
 
 <img src="assets/2022-03-23-11-40-56-image.png" title="" alt="" width="259">
-
-
 
 # Belts
 
@@ -140,14 +132,38 @@ Current version uses MCMaster's 0.2" pitch belts which give us all the benefits 
 
 ![](assets/2022-03-23-16-42-10-image.png)
 
+![wrist joint.gif](C:\Users\mingw\Downloads\wrist%20joint.gif)
 
-
-
-
-# 
+![end joint.gif](C:\Users\mingw\Downloads\end%20joint.gif) 
 
 # Elevator
 
+In order to reduce the load that the motor in charge of the z-axis of the arm would have to face. We used a lead-screw design (like the ones on all 3d printers) and 3 linear rods with linear bearings attached to the elevator.
+
 # Material Selection
+
+Virtually 95% of the entire robot arm is made from 3d printed PLA plastic that was printed on my Prusa I3 MK3S. 
+
+
+
+## Aluminum parts
+
+There are some aluminum parts on the Robot Arm that were milled from the Omio CNC Mill. These include the motor tensioning plates and plates "embedded" inside of the motor housing. We needed to use aluminum here because the force that the belts exerted onto the motors was immense and often bent PLA plastic even when printed with high infill  
+
+![](assets/2022-03-25-11-48-41-image.png)
+
+## Steel Parts
+
+The Elevator was all made with Steel or brass parts (Linear Rails, Lead Screw Rod, Lead screw nut) purchased from Amazon. For obvious reasons these can't be 3D printed.
+
+
+
+## Carbon Fiber
+
+The arm is made out of 6mm square carbon fiber tubing also bought from Amazon. These things are dirt cheap but incredibly strong and lightweight. Since 
+
+![](assets/2022-03-25-11-53-36-image.png)
+
+
 
 # Gripper
