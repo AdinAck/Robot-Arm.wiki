@@ -1,4 +1,4 @@
-[CAD Model](https://cad.onshape.com/documents/29fa53df151b2f7acb6ff2ed/w/19d051a93780b624dad2efb7/e/04b817f1d9548932f3d74387?renderMode=0&uiState=6239fb118e42d8533661aeb5)
+# [CAD Model](https://cad.onshape.com/documents/29fa53df151b2f7acb6ff2ed/w/19d051a93780b624dad2efb7/e/04b817f1d9548932f3d74387?renderMode=0&uiState=6239fb118e42d8533661aeb5)
 
 # SCARA Robot Arm Design
 
@@ -20,7 +20,7 @@ Although not as cool, the SCARA Arm was the optimal choice since a decrease in l
 
 ## Motor Selection
 
-There were three types of motors that we could use: Steppers, Servos, DC Motors, BLDC Motors. 
+There were four types of motors that we could use: Steppers, Servos, DC Motors, BLDC Motors. 
 
 ### Stepper Motors
 
@@ -94,17 +94,19 @@ Pros:
 
 Cons: 
 
-- Expensive 
+- Could be expensive
 
-- Have to make our own motor controller
+- Have to make our own motor controller or buy a super expensive one
 
 ## Motor Design
 
-Obviously we chose BLDC and it was a great choice.
+Obviously we chose to go with Brushless DC Motors and it was a great choice. We went with these surprisingly cheap [Emaxx 4114 gimbal motors]([EMAX GB4114 Brushless Gimbal Motor Hollow Shaft 42KV 85T | Emax](https://emaxmodel.com/products/emax-gb4114-brushless-gimbal-motor-hollow-shaft-42kv-85t)) at 8$ each. Unfortunately, they are out of stock now :(. The motor controllers that Adin designed are about \$40 a pop so each joint motor only cost us about \$48 which is pretty darn cheap for the amount of power and speed that these motors have. 
 
-The Motor design has to be the best representation of the collaboration between me and Adin. We needing a housing to protect the motor controller, constrain the magnet, and provide mounting points to attach the motor to our robot arm 
+The actual Motor design has to be the best representation of the collaboration between me and Adin. We needing a housing to protect the motor controller, constrain the magnet, and provide mounting points to attach the motor to our robot arm 
 
-The final design is really compact and does a great job of housing the motor. It has a snap on lid which covers the ugly bolts and provides easy access to the board.
+The final design is really compact and does a great job of housing the motor. It has a snap on lid which covers the ugly bolts and provides easy access to the board. 
+
+It also has mine and Adin's logo on it!
 
 ![](assets/2022-03-23-11-41-11-image.png)
 
@@ -112,15 +114,17 @@ The final design is really compact and does a great job of housing the motor. It
 
 # Belts
 
-## First Version
+## First Version of Robot Arm
 
-At first, I simply attached all the motors to each joint because simple is always better. But the second we put it all together in real life, the LEAN from the sheer weight of each motor was unbeareably bad.
+At first, I simply attached all the motors to each joint because simple is always better. But the second we put it all together in real life, the LEAN from the sheer weight of each motor was unbeareably bad. Not only that, but the massive rotational inertia that these things had caused some other problems like shaking and slow movement. Unacceptable!!
 
 <img src="assets/2022-03-23-12-03-08-image.png" title="" alt="" width="333">
 
+![](assets/2022-03-29-13-40-04-motorshakey.gif)
+
 ## Second Version (GT2 Belts)
 
-I realized through an interesting belt-arrangement, the exact same robot arm could be achieved with belts. It moved the Center Of Gravity much closer to the center of rotation and decreased it's rotational interita by a large factor. 
+I realized through an interesting belt-arrangement, the exact same robot arm could be achieved with belts. It moved the Center Of Gravity much closer to the center of rotation and decreased it's rotational interita of the arm by a really large factor. 
 
 <img src="assets/2022-03-23-12-04-23-image.png" title="" alt="" width="490">
 
@@ -128,7 +132,7 @@ The Second Version used GT2 Belts, the same ones that 3D Printers use. Unfortuna
 
 ## Current Version (MCmaster belts)
 
-Current version uses MCMaster's 0.2" pitch belts which give us all the benefits of the GT2 Belt (thin and easy to bend) whilst being much harder to strip. 
+Current version uses MCMaster's 0.2" pitch belts which give us all the benefits of the GT2 Belt (thin and easy to bend) whilst being much harder to strip due to bigger teeth. 
 
 ![](assets/2022-03-23-16-42-10-image.png)
 
@@ -138,17 +142,19 @@ Current version uses MCMaster's 0.2" pitch belts which give us all the benefits 
 
 # Elevator
 
-In order to reduce the load that the motor in charge of the z-axis of the arm would have to face. We used a lead-screw design (like the ones on all 3d printers) and 3 linear rods with linear bearings attached to the elevator.
+In order to reduce the load that the motor in charge of the z-axis of the arm would have to face we used a lead-screw design (like the ones on all 3d printers) and 3 linear rods with linear bearings attached to the elevator. Although it is a little slow, the top motor does not have any issues at all lifting the entire arm. 
+
+![](assets/2022-03-29-13-36-47-elevatorupanddown.gif)
+
+
 
 # Material Selection
 
 Virtually 95% of the entire robot arm is made from 3d printed PLA plastic that was printed on my Prusa I3 MK3S. 
 
-
-
 ## Aluminum parts
 
-There are some aluminum parts on the Robot Arm that were milled from the Omio CNC Mill. These include the motor tensioning plates and plates "embedded" inside of the motor housing. We needed to use aluminum here because the force that the belts exerted onto the motors was immense and often bent PLA plastic even when printed with high infill  
+There are some aluminum parts on the Robot Arm that were milled from the Omio CNC Mill from UCSD's makerspace. These include the motor tensioning plates and plates "embedded" inside of the motor housing. We needed to use aluminum here because the force that the belts exerted onto the motors was immense and often bent PLA plastic even when printed with high infill.  
 
 ![](assets/2022-03-25-11-48-41-image.png)
 
@@ -156,14 +162,22 @@ There are some aluminum parts on the Robot Arm that were milled from the Omio CN
 
 The Elevator was all made with Steel or brass parts (Linear Rails, Lead Screw Rod, Lead screw nut) purchased from Amazon. For obvious reasons these can't be 3D printed.
 
-
-
 ## Carbon Fiber
 
-The arm is made out of 6mm square carbon fiber tubing also bought from Amazon. These things are dirt cheap but incredibly strong and lightweight. Since 
+The arm is made out of 6mm square carbon fiber rodsalso bought from Amazon. These things are dirt cheap but incredibly strong and lightweight, whilst looking very nice.
 
 ![](assets/2022-03-25-11-53-36-image.png)
 
-
-
 # Gripper
+
+## First Gripper Version
+
+![](assets/2022-03-29-13-48-28-servo4bar.gif)
+
+## Second Gripper Version
+
+![](assets/2022-03-29-13-48-16-linearrotatingcam.gif)
+
+## Third Gripper Version
+
+![](assets/2022-03-29-13-50-07-currentgrabberversion.gif)
