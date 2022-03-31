@@ -150,9 +150,9 @@ Current version uses MCMaster's 0.2" pitch belts which give us all the benefits 
 
 ![](assets/2022-03-23-16-42-10-image.png)
 
-![wrist joint.gif](C:\Users\mingw\Downloads\wrist%20joint.gif)
+![wrist joint.gif](assets/wrist%20joint.gif)
 
-![end joint.gif](C:\Users\mingw\Downloads\end%20joint.gif) 
+![end joint.gif](assets/end%20joint.gif) 
 
 # Elevator
 
