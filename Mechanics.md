@@ -1,5 +1,13 @@
 # [CAD Model](https://cad.onshape.com/documents/29fa53df151b2f7acb6ff2ed/w/19d051a93780b624dad2efb7/e/04b817f1d9548932f3d74387?renderMode=0&uiState=6239fb118e42d8533661aeb5)
 
+add documentation for animating joints in onshape 
+
+
+
+
+
+
+
 # SCARA Robot Arm Design
 
 ## Design selection
@@ -146,8 +154,6 @@ In order to reduce the load that the motor in charge of the z-axis of the arm wo
 
 ![](assets/2022-03-29-13-36-47-elevatorupanddown.gif)
 
-
-
 # Material Selection
 
 Virtually 95% of the entire robot arm is made from 3d printed PLA plastic that was printed on my Prusa I3 MK3S. 
@@ -172,12 +178,38 @@ The arm is made out of 6mm square carbon fiber rodsalso bought from Amazon. Thes
 
 ## First Gripper Version
 
+First version was a 4-bar design where a MG995 servo was powering one side, and the other side was kept in sync by a set of gears. I realized that the main issue with this is that as the gripper is closing, it moves closer towards the ground which only complicates grabbing something. It should simply move them closer together without moving downwards or upwards. 
+
 ![](assets/2022-03-29-13-48-28-servo4bar.gif)
 
 ## Second Gripper Version
+
+Second version fixes that main problem by using a cam mechanism on a set of steel M3 rails as a set of guides. Unfortunately they do not slide well and tend to seize and stop working. Plus servos are annoying, so one more redesign was needed. 
 
 ![](assets/2022-03-29-13-48-16-linearrotatingcam.gif)
 
 ## Third Gripper Version
 
 ![](assets/2022-03-29-13-50-07-currentgrabberversion.gif)
+
+This third design improved upon the main previous problems.
+
+### Sliding Mechanism
+
+Instead of sliding on metal rails with a bearing, the current version simply slides on plastic flanges (circled in red) that stick out. After applying some grease, these work really smoothly!
+
+![](assets/2022-03-30-20-18-01-image.png)
+
+
+
+### Rack and Pinion
+
+Instead of a CAM mechanism like in [[#Second Gripper Version]], these use a rack and pinion gear to apply an equal amount of force on the gripper at all states, which is ideal because we are picking up objects that vary in their size . Also it just looks cooler in my opinion. 
+
+
+
+### Motor Design
+
+We replaced the regular servo motor with a smaller gimbal motor, however there was a major complication with this. At first the motor ouput was directly attached to the pinion gear. However, it turns out that the motor had to exert so much energy just to hold an object, that it was heating up and melting the 3D printed plastic. 
+
+ [[#MotorDesign]]
