@@ -1,10 +1,16 @@
 # [CAD Model](https://cad.onshape.com/documents/29fa53df151b2f7acb6ff2ed/w/19d051a93780b624dad2efb7/e/04b817f1d9548932f3d74387?renderMode=0&uiState=6239fb118e42d8533661aeb5)
 
-add documentation for animating joints in onshape 
+Click on the link above to view the robot arm on your web browser!
 
+## Animating Joints
 
+1) Click into the search bar in the top left and type in "motor spin"
 
+2) Right click on any of the "Motor Spinny" joints and click on animate 
 
+3) Press the play button
+
+![](assets/2022-03-31-11-21-15-image.png)
 
 
 
@@ -138,7 +144,7 @@ I realized through an interesting belt-arrangement, the exact same robot arm cou
 
 The Second Version used GT2 Belts, the same ones that 3D Printers use. Unfortunately, they do not handle torque that well and they were extremely prone to stripping even though they were tensioned.
 
-## Current Version (MCmaster belts)
+## Current Version (MCMaster belts)
 
 Current version uses MCMaster's 0.2" pitch belts which give us all the benefits of the GT2 Belt (thin and easy to bend) whilst being much harder to strip due to bigger teeth. 
 
@@ -192,7 +198,7 @@ Second version fixes that main problem by using a cam mechanism on a set of stee
 
 ![](assets/2022-03-29-13-50-07-currentgrabberversion.gif)
 
-This third design improved upon the main previous problems.
+This third design improved upon the previous problems.
 
 ### Sliding Mechanism
 
@@ -200,16 +206,12 @@ Instead of sliding on metal rails with a bearing, the current version simply sli
 
 ![](assets/2022-03-30-20-18-01-image.png)
 
-
-
 ### Rack and Pinion
 
 Instead of a CAM mechanism like in [[#Second Gripper Version]], these use a rack and pinion gear to apply an equal amount of force on the gripper at all states, which is ideal because we are picking up objects that vary in their size . Also it just looks cooler in my opinion. 
 
-
-
 ### Motor Design
 
-We replaced the regular servo motor with a smaller gimbal motor, however there was a major complication with this. At first the motor ouput was directly attached to the pinion gear. However, it turns out that the motor had to exert so much energy just to hold an object, that it was heating up and melting the 3D printed plastic. 
+We replaced the regular servo motor with a smaller gimbal motor (insert link here to new motor) , however there was a major complication with this. At first the motor ouput was directly attached to the pinion gear. However, it turns out that the motor had to exert so much energy just to hold an object, that it was heating up and melting the 3D printed plastic. The new motor housing incorporates a two stage herringbone gear reduction that is approximately 1:4, 
 
- [[#MotorDesign]]
+![](assets/2022-03-31-11-23-34-GearRatio.gif)
