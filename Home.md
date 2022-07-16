@@ -21,7 +21,6 @@
     - Elevator 
     - 3D Printing & Carbon Fiber
     - GrabbyThing Rev3
-    - 
   
   - Software
     

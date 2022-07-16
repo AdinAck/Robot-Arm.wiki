@@ -22,8 +22,11 @@ Double click on `main.py`.
 
 If all goes well, a terminal window should open, and a graphical interface should appear.
 
-![](assets/52f82b64782650ac221b8d2ec3d17beb23a1327d.png)
+![](assets/main_gui.png)
 
 ## Using the GUI
 
 In the menubar, you will see 2 options, *FIle* and *Tools*.
+
+![](assets/file.png)
+![](assets/tools.png)
